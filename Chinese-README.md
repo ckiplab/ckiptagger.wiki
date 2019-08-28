@@ -56,8 +56,8 @@ from ckiptagger import data_utils, construct_dictionary, WS, POS, NER
 # data_utils.downlaod_data_url("./") # iis-ckip
 data_utils.downlaod_data_gdown("./") # gdrive-ckip
 ```
-- ./data/model_ner/pos_list.txt -> 詞性列表，請見 [Technical Report no. 93-05](http://ckip.iis.sinica.edu.tw/CKIP/tr/9305_2013%20revision.pdf)
-- ./data/model_ner/label_list.txt -> 實體類別列表，請見 [OntoNotes Release 5.0](https://catalog.ldc.upenn.edu/docs/LDC2013T19/OntoNotes-Release-5.0.pdf) p.21,22
+- ./data/model_ner/pos_list.txt -> 詞性列表，請見 [Wiki](https://github.com/ckiplab/ckiptagger/wiki/POS-Tags) / [Technical Report no. 93-05](http://ckip.iis.sinica.edu.tw/CKIP/tr/9305_2013%20revision.pdf)
+- ./data/model_ner/label_list.txt -> 實體類別列表，請見 [Wiki](https://github.com/ckiplab/ckiptagger/wiki/Entity-Types) / [OntoNotes Release 5.0](https://catalog.ldc.upenn.edu/docs/LDC2013T19/OntoNotes-Release-5.0.pdf) p.21,22
 - ./data/embedding_* -> 字/詞 向量
 
 ### 2. 載入模型
