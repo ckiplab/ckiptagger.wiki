@@ -7,7 +7,7 @@
 
 相關展示網站
 - [CkipTagger](http://ckip.iis.sinica.edu.tw/service/ckiptagger)
-- [CKIPWS (classic)](http://ckipsvr.iis.sinica.edu.tw)
+- [CKIPWS (傳統斷詞)](http://ckipsvr.iis.sinica.edu.tw)
 - [CKIP CoreNLP](http://ckip.iis.sinica.edu.tw/service/corenlp)
 
 特色
