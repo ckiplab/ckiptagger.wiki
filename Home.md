@@ -18,7 +18,7 @@
 
 ## 安裝
 
-tl;dr.
+標準安裝
 ```
 pip install -U ckiptagger[tf,gdown]
 ```
