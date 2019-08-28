@@ -28,12 +28,12 @@ CkipTagger是在PyPI上的Python package. 需求:
 - tensorflow / tensorflow-gpu (其中之一)
 - gdown (非必要，用來從google drive下載模型檔)
 
-(最小安裝) 如果您已安裝TensorFlow，且想要自行下載模型檔。
+(最小安裝) 如果您已安裝 TensorFlow，且想要自行下載模型檔。
 ```
 pip install -U ckiptagger
 ```
 
-(完整安裝) 如果您剛建立一個乾淨的虛擬環境，並想要包含GPU支援在內的所有東西。
+(完整安裝) 如果您剛建立一個乾淨的虛擬環境，並想要包含 GPU 支援在內的所有東西。
 ```
 pip install -U ckiptagger[tfgpu,gdown]
 ```
@@ -52,15 +52,15 @@ from ckiptagger import data_utils, construct_dictionary, WS, POS, NER
 - [gdrive-ckip](https://drive.google.com/drive/folders/105IKCb88evUyLKlLondvDBoh7Dy_I1tm)
 - [gdrive-jacobvsdanniel](https://drive.google.com/drive/folders/15BDjL2IaX3eYdFVzT422VwCb743Hrbi3)
 
-您可以用內建API下載並解壓縮到指定路徑。
+您可以用內建 API 下載並解壓縮到指定路徑。
 ```python
 # 下載至 ./data.zip (2GB) 然後解壓縮至 ./data/
 # data_utils.downlaod_data_url("./") # iis-ckip
 data_utils.downlaod_data_gdown("./") # gdrive-ckip
 ```
-- ./data/model_ner/pos_list.txt -> 詞性列表，請見[Technical Report no. 93-05](http://ckip.iis.sinica.edu.tw/CKIP/tr/9305_2013%20revision.pdf)
-- ./data/model_ner/label_list.txt -> 實體類別列表，請見[OntoNotes Release 5.0](https://catalog.ldc.upenn.edu/docs/LDC2013T19/OntoNotes-Release-5.0.pdf) p.21,22
-- ./data/embedding_* -> 字/詞向量
+- ./data/model_ner/pos_list.txt -> 詞性列表，請見 [Technical Report no. 93-05](http://ckip.iis.sinica.edu.tw/CKIP/tr/9305_2013%20revision.pdf)
+- ./data/model_ner/label_list.txt -> 實體類別列表，請見 [OntoNotes Release 5.0](https://catalog.ldc.upenn.edu/docs/LDC2013T19/OntoNotes-Release-5.0.pdf) p.21,22
+- ./data/embedding_* -> 字/詞 向量
 
 ### 2. 載入模型
 ```python
