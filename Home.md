@@ -38,7 +38,7 @@ pip install -U ckiptagger
 pip install -U ckiptagger[tfgpu,gdown]
 ```
 
-## 使用教學
+## 使用方法
 
 完整示範腳本: demo.py. 以下章節假設:
 ```python
