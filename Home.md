@@ -1,4 +1,4 @@
-# CkipTagger 中文 README
+# CkipTagger (中文 README)
 
 本開源中文處理工具包含
 * (WS) 斷詞
