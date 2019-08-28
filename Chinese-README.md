@@ -1,6 +1,4 @@
-# CkipTagger (中文 README)
-
-本開源中文處理工具包含
+CkipTagger開源中文處理工具包含
 * (WS) 斷詞
 * (POS) 詞性標注
 * (NER) 實體辨識
