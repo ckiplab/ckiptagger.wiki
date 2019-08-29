@@ -1,3 +1,5 @@
+Ordered by frequency:
+
 | Type | Description |
 |-|-|
 | GPE | Countries, cities, states |

@@ -1,3 +1,5 @@
+Ordered by type:
+
 | Type | Description |
 |-|-|
 | A | 非謂形容詞 |
