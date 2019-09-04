@@ -32,7 +32,7 @@ pip install -U ckiptagger[tf,gdown]
 ```
 
 CkipTagger是在PyPI上的Python package. 需求:
-- python>=3.5 (僅demo.py裡的f-string輸出需要>=3.6)
+- python>=3.6
 - tensorflow / tensorflow-gpu (其中之一)
 - gdown (非必要，用來從google drive下載模型檔)
 
