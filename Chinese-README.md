@@ -11,10 +11,18 @@ CkipTagger開源中文處理工具包含
 - [CKIP CoreNLP](http://ckip.iis.sinica.edu.tw/service/corenlp)
 
 特色
-- +1.4%/+4.0%/+2.2% 表現 vs. 傳統 CKIPWS(/POS/NER) on ASBC4.0/OntoNotes5.0 ([details](https://github.com/ckiplab/ckiptagger/wiki/Performance))
+- 斷詞表現增進
 - 不會自動 增/刪/改 字
 - 支援不限長度的句子
 - 支援使用者自訂 參考/強制 詞典
+
+ASBC 4.0 測試集 (50,000句)
+
+| Tool | (WS) prec | (WS) rec | (WS) f1 | (POS) acc |
+|:-:|:-:|:-:|:-:|:-:|
+| CkipTagger       | 97.49% | 97.17% | 97.33% | 94.59% |
+| CKIPWS (classic) | 95.85% | 95.96% | 95.91% | 90.62% |
+| Jieba-zh_TW      | 90.51% | 89.10% | 89.80% | -- |
 
 ## 安裝
 
@@ -190,3 +198,5 @@ Peng-Hsuan Li, Tsu-Jui Fu, and Wei-Yun Ma. 2019. [Remedying BiLSTM-CNN Deficienc
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />
 Copyright 2019 CKIP under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+商用授權請聯繫 <<ckiptagger_cm@iis.sinica.edu.tw>>
