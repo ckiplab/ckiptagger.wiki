@@ -11,7 +11,7 @@ CkipTagger開源中文處理工具包含
 - [CKIP CoreNLP](http://ckip.iis.sinica.edu.tw/service/corenlp)
 
 特色
-- +1.4%/+4.0%/+2.2% 表現 vs. 傳統 CKIPWS(/POS/NER) on ASBC4.0/OntoNotes5.0
+- +1.4%/+4.0%/+2.2% 表現 vs. 傳統 CKIPWS(/POS/NER) on ASBC4.0/OntoNotes5.0 ([details](https://github.com/ckiplab/ckiptagger/wiki/Performance))
 - 不會自動 增/刪/改 字
 - 支援不限長度的句子
 - 支援使用者自訂 參考/強制 詞典
