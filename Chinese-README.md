@@ -7,8 +7,8 @@ CkipTagger開源中文處理工具包含
 
 相關展示網站
 - [CkipTagger](http://ckip.iis.sinica.edu.tw/service/ckiptagger)
-- [CKIPWS (傳統斷詞)](http://ckipsvr.iis.sinica.edu.tw)
 - [CKIP CoreNLP](http://ckip.iis.sinica.edu.tw/service/corenlp)
+- [CKIPWS (傳統斷詞)](http://ckipsvr.iis.sinica.edu.tw)
 
 特色
 - 斷詞表現增進
