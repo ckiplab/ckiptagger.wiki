@@ -1,3 +1,28 @@
+#### GitHub
+
+https://github.com/ckiplab/ckiptagger
+
+[![GitHub release](https://img.shields.io/github/v/release/ckiplab/ckiptagger.svg?maxAge=3600)](https://github.com/ckiplab/ckiptagger/releases)
+[![GitHub release date](https://img.shields.io/github/release-date/ckiplab/ckiptagger.svg?maxAge=3600)](https://github.com/ckiplab/ckiptagger/releases)
+[![GitHub issues](https://img.shields.io/github/issues/ckiplab/ckiptagger.svg?maxAge=3600)](https://github.com/ckiplab/ckiptagger/issues)
+
+#### PyPI
+
+https://pypi.org/project/ckiptagger
+
+[![PyPI version](https://img.shields.io/pypi/v/ckiptagger.svg?maxAge=3600)](https://pypi.org/project/ckiptagger)
+[![PyPI license](https://img.shields.io/pypi/l/ckiptagger.svg?maxAge=3600)](https://github.com/ckiplab/ckiptagger/blob/master/LICENSE)
+[![PyPI python](https://img.shields.io/pypi/pyversions/ckiptagger.svg?maxAge=3600)](https://pypi.org/project/ckiptagger)
+
+#### 說明文件
+
+https://github.com/ckiplab/ckiptagger/wiki
+
+#### 作者 / 維護者
+
+[李朋軒](https://jacobvsdanniel.github.io)@[詞庫小組(CKIP)](http://ckip.iis.sinica.edu.tw) (作者/維護者)<br />
+[馬偉雲](https://www.iis.sinica.edu.tw/pages/ma/index_zh.html)@[詞庫小組(CKIP)](http://ckip.iis.sinica.edu.tw) (維護者)<br />
+
 ## 簡介
 
 CkipTagger開源中文處理工具包含
