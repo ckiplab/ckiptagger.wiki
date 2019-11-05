@@ -56,7 +56,7 @@ ASBC 4.0 測試集 (50,000句)
 pip install -U ckiptagger[tf,gdown]
 ```
 
-CkipTagger是在PyPI上的Python package. 需求:
+CkipTagger是在PyPI上的Python package. 需求：
 - python>=3.6
 - tensorflow>=1.13.1,<2 / tensorflow-gpu>=1.13.1,<2 (其中之一)
 - gdown (非必要，用來從google drive下載模型檔)
@@ -73,7 +73,7 @@ pip install -U ckiptagger[tfgpu,gdown]
 
 ## 使用方法
 
-完整示範腳本: demo.py. 以下章節假設:
+完整示範腳本：demo.py. 以下章節假設：
 ```python
 from ckiptagger import data_utils, construct_dictionary, WS, POS, NER
 ```
@@ -97,6 +97,11 @@ data_utils.download_data_gdown("./") # gdrive-ckip
 
 ### 2. 載入模型
 ```python
+# 使用 GPU：
+#    1. 安裝 tensorflow-gpu (請見安裝說明)
+#    2. 設定 CUDA_VISIBLE_DEVICES 環境變數，例如：os.environ["CUDA_VISIBLE_DEVICES"] = "0"
+#    3. 設定 disable_cuda=False，例如：ws = WS("./data", disable_cuda=False)
+# 使用 CPU：
 ws = WS("./data")
 pos = POS("./data")
 ner = NER("./data")
