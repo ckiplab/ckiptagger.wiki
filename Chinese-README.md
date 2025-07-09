@@ -1,10 +1,14 @@
-#### [GitHub](https://github.com/ckiplab/ckiptagger)
+#### GitHub
+
+https://github.com/ckiplab/ckiptagger
 
 [![GitHub release](https://img.shields.io/github/v/release/ckiplab/ckiptagger.svg?maxAge=3600)](https://github.com/ckiplab/ckiptagger/releases)
 [![GitHub release date](https://img.shields.io/github/release-date/ckiplab/ckiptagger.svg?maxAge=3600)](https://github.com/ckiplab/ckiptagger/releases)
 [![GitHub issues](https://img.shields.io/github/issues/ckiplab/ckiptagger.svg?maxAge=3600)](https://github.com/ckiplab/ckiptagger/issues)
 
-#### [PyPI](https://pypi.org/project/ckiptagger)
+#### PyPI
+
+https://pypi.org/project/ckiptagger
 
 [![PyPI version](https://img.shields.io/pypi/v/ckiptagger.svg?maxAge=3600)](https://pypi.org/project/ckiptagger)
 [![PyPI license](https://img.shields.io/pypi/l/ckiptagger.svg?maxAge=3600)](https://github.com/ckiplab/ckiptagger/blob/master/LICENSE)
@@ -12,10 +16,7 @@
 
 #### 說明文件
 
-- [wiki](https://github.com/ckiplab/ckiptagger/wiki)
-- [slides](https://drive.google.com/file/d/1N6OuN-JBTyM4C9Qb80YUKofHYMYW7O9R/view?usp=sharing)
-- [colab-1](https://colab.research.google.com/drive/1ZnB46vPPiClDxEulZ27BD1WEsNohFYey)
-- [colab-2](https://colab.research.google.com/drive/16bOoAP3wi0g4FaFNJbhcLCVCfkVvb9EQ#scrollTo=ooa11tl9KeQ9)
+https://github.com/ckiplab/ckiptagger/wiki
 
 #### 作者 / 維護者
 
@@ -50,25 +51,17 @@ ASBC 4.0 測試集 (50,000句)
 
 ## 安裝
 
-標準安裝
 ```
-pip install -U ckiptagger[tf,gdown]
+python3 -m pip install -U pip
+python3 -m pip install ckiptagger
 ```
 
 CkipTagger是在PyPI上的Python package. 需求：
 - python>=3.6
-- tensorflow>=1.13.1 / tensorflow-gpu>=1.13.1 (其中之一)
-- gdown (非必要，用來從google drive下載模型檔)
 
-(最小安裝) 如果您已安裝 TensorFlow，且想要自行下載模型檔。
-```
-pip install -U ckiptagger
-```
-
-(完整安裝) 如果您剛建立一個乾淨的虛擬環境，並想要包含 GPU 支援在內的所有東西。
-```
-pip install -U ckiptagger[tfgpu,gdown]
-```
+安裝CkipTagger的同時，下列的packages及它們的dependencies也會自動安裝：
+- tf-keras (Keras與TensorFlow, 它們是CkipTagger的後端元件)
+- gdown (用以從Google Drive下載模型檔案)
 
 ## 使用方法
 
@@ -96,11 +89,20 @@ data_utils.download_data_gdown("./") # gdrive-ckip
 
 ### 2. 載入模型
 ```python
-# 使用 GPU：
-#    1. 安裝 tensorflow-gpu (請見安裝說明)
-#    2. 設定 CUDA_VISIBLE_DEVICES 環境變數，例如：os.environ["CUDA_VISIBLE_DEVICES"] = "0"
-#    3. 設定 disable_cuda=False，例如：ws = WS("./data", disable_cuda=False)
-# 使用 CPU：
+# 若要使用 GPU：
+#    步驟1. 安裝 TensorFlow (CkipTagger的後端) 的 CUDA (Nvidia GPU) 支援
+#       (command line)
+#       python -m pip install tensorflow[and-cuda]
+#    步驟2. 設定 CUDA_VISIBLE_DEVICES 環境變數
+#       (python script)
+#       os.environ["CUDA_VISIBLE_DEVICES"] = "0"
+#    步驟3. 設定 disable_cuda=False
+#       (python script)
+#       ws = WS("./data", disable_cuda=False)
+#       pos = POS("./data", disable_cuda=False)
+#       ner = NER("./data", disable_cuda=False)
+
+# 若要使用 CPU：
 ws = WS("./data")
 pos = POS("./data")
 ner = NER("./data")
@@ -139,10 +141,10 @@ sentence_list = [
 
 word_sentence_list = ws(
     sentence_list,
-    # sentence_segmentation = True, # To consider delimiters
-    # segment_delimiter_set = {",", "。", ":", "?", "!", ";"}), # This is the defualt set of delimiters
-    # recommend_dictionary = dictionary1, # words in this dictionary are encouraged
-    # coerce_dictionary = dictionary2, # words in this dictionary are forced
+    # sentence_segmentation=True, # To consider delimiters
+    # segment_delimiter_set={",", "。", ":", "?", "!", ";"}), # This is the defualt set of delimiters
+    # recommend_dictionary=dictionary1, # words in this dictionary are encouraged
+    # coerce_dictionary=dictionary2, # words in this dictionary are forced
 )
 
 pos_sentence_list = pos(word_sentence_list)
@@ -165,7 +167,7 @@ def print_word_pos_sentence(word_sentence, pos_sentence):
         print(f"{word}({pos})", end="\u3000")
     print()
     return
-    
+
 for i, sentence in enumerate(sentence_list):
     print()
     print(f"'{sentence}'")
@@ -228,6 +230,3 @@ Peng-Hsuan Li, Tsu-Jui Fu, and Wei-Yun Ma. 2020. Why Attention? Analyze BiLSTM D
 Copyright (c) 2019 [CKIP Lab](https://ckip.iis.sinica.edu.tw/).
 
 This Work is licensed under the GNU General Public License v3.0 without any warranties. The license text in full can be getting access at the file named COPYING-GPL-3.0. Any person obtaining a copy of this Work and associated documentation files is granted the rights to use, copy, modify, merge, publish, and distribute the Work for any purpose. However if any work is based upon this Work and hence constitutes a Derivative Work, the GPL-3.0 license requires distributions of the Work and the Derivative Work to remain under the same license or a similar license with the Source Code provision obligation.
-
-For commercial license without the Source Code conveying liability, please contact <ckiptagger_cm [at] iis.sinica.edu.tw><br />
-For other questions, please contact <ckiptagger [at] iis.sinica.edu.tw>
