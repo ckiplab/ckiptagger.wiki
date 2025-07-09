@@ -52,8 +52,8 @@ ASBC 4.0 測試集 (50,000句)
 ## 安裝
 
 ```
-python3 -m pip install -U pip
-python3 -m pip install ckiptagger
+python -m pip install -U pip
+python -m pip install ckiptagger
 ```
 
 CkipTagger是在PyPI上的Python package. 需求：
